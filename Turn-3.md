@@ -164,11 +164,9 @@
  
 ____________________
 
-## STATUS
+## STATUS REPORT
 
-### ASIA
-
-#### Sassanid Empire
+### Sassanid Empire
 Player: Coin  
 Actions: 4  
 Income: +100 talents, +3 manpower  
@@ -188,10 +186,8 @@ Army:
 Navy: 3 units  
  
 Defences: Merv forts, Walls of Peroz (Ctesiphon) \[complete Late 480]  
-
-### EUROPA ORIENS
  
-#### Eastern Roman Empire
+### Eastern Roman Empire
 Player: Smedley (Karlito)  
 Actions: 4  
 Income: +133.5 talents, +1 manpower  
@@ -223,7 +219,7 @@ Navy:
 Army:  
 (in Crimea: 1 HI, 1 LI, 1 A)  
  
-#### Thracian Ostrogoths
+### Thracian Ostrogoths
 Player: Kamael (Alkasyn)  
 Actions: 2  
 Income: +28 talents, +2 manpower  
@@ -238,10 +234,8 @@ Army:
 (in Crimea: 1 LI, 1 A, 2 LC) -2 talents  
  
 Defences: Thracian castra  
-
-### EUROPA OCCIDENS
  
-#### Western Roman Empire
+### Western Roman Empire
 Player: ykl  
 Actions: 2  
 Income: +50 talents, +1 manpower  
@@ -253,7 +247,7 @@ Leaders:
 Military:  
 Army: 2 HI, 4 LI, 1 A, 2 HC  
  
-#### Rex Italiae
+### Rex Italiae
 Player: Lil Red L (RinKou)  
 Actions: 3  
 Income: +49.5 talents, +3 manpower  
@@ -272,7 +266,7 @@ Army:
  
 Defences: West Alpine Forts, North Alpine fortifications  
  
-#### Roman Gaul
+### Roman Gaul
 Player: Aloe (Argavyon)  
 Actions: 3  
 Income: +54 talents, +1 manpower  
@@ -290,7 +284,7 @@ Navy: 1 unit
 - Frankish Tribes (under Childeric)  
 Army: 1 HI, 1 LI, 2 A, 3 LC  
  
-#### Burgundian foederati
+### Burgundian foederati
 Player: Alatan (YFNH)  
 Actions: 3  
 Income: +40 talents, +2 manpower  
@@ -302,7 +296,7 @@ Leaders:
 Military:  
 Army: 4 HI, 5 LI, 3 A  
  
-#### Moesian Ostrogoths
+### Moesian Ostrogoths
 Player: Lupusam  
 Actions: 3 actions  
 Income: +61 talents, +3 manpower  
@@ -317,7 +311,7 @@ Army:
 (in Moesia: 1 LI, 2 LC)  
 (in Crimea: 2 HI, 2 LI, 2 A, 2 HA) -4 talents  
  
-#### Kingdom of the Gepids
+### Kingdom of the Gepids
 Player: yoko (jelly_moon)  
 Actions: 2 actions  
 Income: +30 talents, +3 manpower  
@@ -332,7 +326,7 @@ Army:
 (in Gepidia: 4 HI, 1 LI, 1 A, 1 LC, 1 HC, 1 HA)  
 (south of Viminacium: 1 LI, 1 A) -1 talents  
  
-#### Kingdom of the Rugii
+### Kingdom of the Rugii
 Player:  
 Actions: 2 actions  
 Income: +40 talents, +4 manpower  
@@ -343,7 +337,7 @@ Leaders:
 Military:  
 Army: 1 HI, 5 LI, 3 A  
  
-#### Kingdom of the Visigoths
+### Kingdom of the Visigoths
 Player: Masumi (LizH)  
 Actions: 4 actions  
 Income: +60 talents, +3 manpower  
@@ -359,7 +353,7 @@ Navy: 2 units
 - Hispania Baetica  
 Army: 2 LI, 1 A, 2 LC  
  
-#### Kingdom of the Suebi
+### Kingdom of the Suebi
 Actions: 2 actions  
 Income: +20 talents, +3 manpower  
  
@@ -368,10 +362,8 @@ Leaders:
  
 Military:  
 Army: 1 HI, 2 LI, 2 A, 1 HC  
-
-### AFRICA
  
-#### Kingdom of the Vandals and Alans
+### Kingdom of the Vandals and Alans
 Player: Master of Oblivion  
 Actions: 4  
 Income: +64 talents, +1 manpower  
