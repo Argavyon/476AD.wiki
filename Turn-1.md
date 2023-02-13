@@ -105,7 +105,7 @@
   
 * Unrest captures the city of Alexandria, as pagans in the city riot in response to rumours that the local bishops are intending to demolish their temples. A hub of non-Christian sentiment in the Roman Empire, the mobs burn down a local Nicene Christian church and throw three priests into the harbour.  
   
-____________________  
+## STATUS REPORT
   
 ### Sassanid Empire  
 Player: Coin  
