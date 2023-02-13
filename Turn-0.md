@@ -2,6 +2,8 @@
   
 ## MAP  
 ![map](https://i.imgur.com/Xu8CXp7.png)
+
+## STATUS REPORT
   
 ### Sassanid Empire  
 Player: Coin  
