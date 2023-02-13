@@ -8,7 +8,7 @@
  
 - Action Points (AP) function as a limit to how much you can do in one turn. Actions are lost if not used in the turn.
  
- 
+## List of Actions 
 Below is a list of available actions and their costs.
  
 Domestic \[Cost - 1 AP]  
@@ -49,7 +49,7 @@ Additionally, to allow players to add some flavour to their armies, the followin
 >  **-25t** Train army \[Either drill your existing army to cement their loyalty and scare someone, or else begin training them in new tactics to create a unique unit over several turns]
  
  
-Leaders
+## Leaders
  
 All factions have “leaders”. These will be at a minimum the leader of your faction, but may include generals, politicians, and other notables. Leaders either arise historically or naturally, or can be recruited. There is an absolute cap of 5 leaders.
  
@@ -65,7 +65,7 @@ These stats are ranked from 1 to 5, with 3 being as high as you’d typically ex
 When used and successful but not rewarded, or when disloyal, leaders can pose a risk to the stability of your faction - potentially leading to coups, civil wars, attempts to weaken your authority, and other internal issues.
  
  
-Battles/Wars
+## Battles/Wars
  
 A brief overview of the combat system happening behind the scenes. Detailed understanding is NOT required - you’ll be able to obtain comparable and fair results by acting sensibly.
  
