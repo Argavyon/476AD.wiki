@@ -218,6 +218,18 @@ Navy:
 - Flavius Longinus  
 Army:  
 (in Crimea: 1 HI, 1 LI, 1 A)  
+
+### Western Roman Empire
+Player: ykl  
+Actions: 2  
+Income: +50 talents, +1 manpower  
+ 
+Leaders:  
+— Emperor Julius Nepos (1 command | 2 management | 1 influence)  
+— Ovida (1 command | 2 management | 2 influence)  
+ 
+Military:  
+Army: 2 HI, 4 LI, 1 A, 2 HC  
  
 ### Thracian Ostrogoths
 Player: Kamael (Alkasyn)  
@@ -234,18 +246,6 @@ Army:
 (in Crimea: 1 LI, 1 A, 2 LC) -2 talents  
  
 Defences: Thracian castra  
- 
-### Western Roman Empire
-Player: ykl  
-Actions: 2  
-Income: +50 talents, +1 manpower  
- 
-Leaders:  
-— Emperor Julius Nepos (1 command | 2 management | 1 influence)  
-— Ovida (1 command | 2 management | 2 influence)  
- 
-Military:  
-Army: 2 HI, 4 LI, 1 A, 2 HC  
  
 ### Rex Italiae
 Player: Lil Red L (RinKou)  
