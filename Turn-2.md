@@ -163,7 +163,7 @@
   
 * In response to the riots in Alexandria, Emperor Zeno issues a general pardon and provides funds for the damaged church to be restored. However, the mob Is not so easily appeased, and pagan protests erupt again - this time in a more disparate manner, rather than concentrated - and several churches are ransacked. They demand an end to conversions in the province, and the replacement of the governor.  
   
-____________________  
+## STATUS REPORT
   
 ### Sassanid Empire  
 Player: Coin  
