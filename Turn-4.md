@@ -1,10 +1,11 @@
-EARLY 478
+# EARLY 478
  
-MAP: https://i.imgur.com/Sl9NX6j.png
+## MAP
+![Map](https://i.imgur.com/Sl9NX6j.png)
  
-=NEWS=
+## NEWS
  
-=EUROPA OCCIDENS=
+### EUROPA OCCIDENS
  
 *Following the capture of Odoacer, an accord is brokered between the King of Italy and Emperor Julius Nepos. Nepos affirms Odoacer as "rex Italiae", nominally subordinating Italia to his rule from Dalmatia.
  
@@ -58,7 +59,7 @@ MAP: https://i.imgur.com/Sl9NX6j.png
  
 *As King Euric's army travels through Hispania, they put on a grand show for the benefit of nobles and the common people alike, distributing alms, catering to local nobility, and pledging future public works plans. Although the time taken for the army to pass along its route buys crucial time for the Jovianius to avoid complete destruction, his fate looks ill without Roman help.
  
-=EUROPA ORIENS=
+### EUROPA ORIENS
  
 *Under the leadership of Crimean Gothic leader Theodegisclus, the Ostrogothic and Roman forces besieging Crimea agree a peace. Illig is recognised as ruler of the Turkic-Gothic Kingdom in Crimea, as an associate state of the Roman Empire.
  
@@ -98,7 +99,7 @@ MAP: https://i.imgur.com/Sl9NX6j.png
  
 *Onoulphus orders the troops to launch a full attack on the Gepids near Singidunum. 1 HI, 1 LI, 1 A, and 1 LC attack 1 HI, 2 LI, and 1 A. The surprise attack, coming from a slightly more powerful but much better prepared force, inflicts serious damage on Cunimund's army. Onoulphus declares victory in short order, having destroyed 1 unit of light infantry and 1 archer, forcing the remaining troops back into Gepidia.
  
-=ASIA=
+### ASIA
  
 *Emperor Marcianus reaches out to the Army at Antioch, and orders their advance into Anatolia to chase down any remaining supporters of Armatus there, and to pacify the Isaurians following Longinus' declared claim.
  
@@ -132,7 +133,7 @@ MAP: https://i.imgur.com/Sl9NX6j.png
  
 *For their part, the Alchon put out their own call for help...
  
-=AFRICA=
+### AFRICA
  
 *Having captured the Moorish capital of Altava, King Huneric of the Vandals raises an Alan warchief by the name of Gorida to stay and garrison the city.
  
@@ -162,8 +163,10 @@ MAP: https://i.imgur.com/Sl9NX6j.png
  
  
 ____________________
+
+## Status Report
  
-=Sassanid Empire=
+### Sassanid Empire
 Player: Coin
 Actions: 4
 Income: +89 talents, +3 manpower
@@ -185,7 +188,7 @@ Navy: 3 units
  
 Defences: Merv forts, Walls of Peroz (Ctesiphon) [complete Late 480]
  
-=Eastern Roman Empire=
+### Eastern Roman Empire
 Player: 
 Actions: 4
 Income: +133.5 talents, +1 manpower
@@ -225,7 +228,7 @@ Navy:
 (in Crimea: 4 units)
  
 -
-Thracian Ostrogoths
+### Thracian Ostrogoths
 Player: Kamael (Alkasyn)
 Actions: 2
 Income: +28 talents, +2 manpower
@@ -242,7 +245,7 @@ Army:
  
 Defences: Thracian castra
  
-=Western Roman Empire=
+### Western Roman Empire
 Player: ykl
 Actions: 2
 Income: +65 talents, +2 manpower
@@ -258,7 +261,7 @@ Army:
 (in Dalmatia: 1 HI, 2 A)
  
 -
-Rex Italiae
+### Rex Italiae
 Player: Lil Red L (RinKou)
 Actions: 3
 Income: +49.5 talents, +2 manpower
@@ -278,7 +281,7 @@ Army:
 Defences: West Alpine Forts, North Alpine fortifications
  
 -
-Roman Gaul
+### Roman Gaul
 Player: Aloe (Argavyon)
 Actions: 3
 Income: +69 talents, +1 manpower
@@ -298,7 +301,7 @@ Frankish Tribes (under Childeric)
 Army: 1 HI, 1 LI, 2 A, 3 LC
  
 -
-Burgundian foederati
+### Burgundian foederati
 Player: Alatan (YFNH)
 Actions: 3
 Income: +40 talents, +2 manpower
@@ -310,7 +313,7 @@ Leaders:
 Military:
 Army: 4 HI, 5 LI, 3 A
  
-=Moesian Ostrogoths=
+### Moesian Ostrogoths
 Player: Lupusam
 Actions: 3 actions
 Income: +61 talents, +2 manpower
@@ -325,7 +328,7 @@ Army:
 (in Moesia: 1 LI, 2 LC, 2 HC, 2 HA)
 (in Marcianople: 2 HI, 2 LI, 2 A, 2 HA) -4 talents
  
-=Kingdom of the Gepids=
+### Kingdom of the Gepids
 Player: yoko (jelly_moon)
 Actions: 2 actions
 Income: +30 talents, +3 manpower
@@ -339,7 +342,7 @@ Military:
 Army:
 (in Gepidia: 5 HI, 2 LI, 1 A, 1 LC, 1 HC, 1 HA)
  
-=Kingdom of the Rugii=
+### Kingdom of the Rugii
 Player:
 Actions: 2 actions
 Income: +40 talents, +4 manpower
@@ -350,7 +353,7 @@ Leaders:
 Military:
 Army: 1 HI, 5 LI, 3 A
  
-=Kingdom of the Visigoths=
+### Kingdom of the Visigoths
 Player: Masumi (LizH)
 Actions: 4 actions
 Income: +60 talents, +3 manpower
@@ -379,7 +382,7 @@ Leaders:
 Military:
 Army: 1 HI, 2 LI, 2 A, 1 HC
  
-=Kingdom of the Vandals, Alans and Berbers=
+### Kingdom of the Vandals, Alans and Berbers
 Player: Master of Oblivion
 Actions: 4
 Income: +62 talents, +1 manpower
@@ -402,7 +405,7 @@ Defences: Thubactis Fort
  
 ____________________
  
-NPCs
+### NPCs
  
 -Ghassanids-
 Army: 1 HI, 2 LI, 2 LC, 1 CC
